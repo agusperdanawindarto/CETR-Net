@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE",
+  "method": "maskvsc",
+  "seed": 2025,
+  "n_records": 200,
+  "n_groups": 197,
+  "checkpoint_hashes": {
+    "vig/best.pt": "67c588fbf9d77a729a51265349a91b121c8368275bfb4a1761c97e2637cc0a79",
+    "seg/best.pt": "6c62a30affc95efa8c304609df58d9631167cf825bba8f45160d303dbba7b390"
+  },
+  "metrics": {
+    "dice": 6.428773945425e-05,
+    "iou": 6.428773945425e-05,
+    "cldice": 1.0004628834329078e-05
+  },
+  "scope": "supplementary comparator on already-exposed FIVES V2; no model/threshold tuning"
+}

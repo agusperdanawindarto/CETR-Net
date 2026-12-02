@@ -1,0 +1,12 @@
+method,masks,archive,sha256,bytes,availability
+independent_backbone,600,independent_backbone.zip,145507ddb6d6c5dcd6e208b7cab4eb33b9f861caddbd72a9b3c3a270706d94cb,5024869,local archive; bulk masks excluded from public release
+natural_full_symmetric,600,natural_full_symmetric.zip,ab9c7c4a0d3f614b401bac3ea3ec38d7a9681635ed6fea353d2ff116e7661da0,5031065,local archive; bulk masks excluded from public release
+break_only,600,break_only.zip,2932b4f82135ad654e52e0513ac6e08e00f6251717efc64ce65c10bef8370464,5031040,local archive; bulk masks excluded from public release
+false_only,600,false_only.zip,05a29f96d7b41c9c561fb17494f6457c3475248d77c0002adec0304d43eafa30,5028902,local archive; bulk masks excluded from public release
+dual_full_symmetric,600,dual_full_symmetric.zip,8d1f985325a566b46a8704f598a62167e9b1902591ea39095fb97073c1dffd4a,5032171,local archive; bulk masks excluded from public release
+dual_geometry,600,dual_geometry.zip,bede4ae66705f61cd4e031f26bb94acd1ccb0dccfcaa9fbf9cddce4489fa2582,5032356,local archive; bulk masks excluded from public release
+dual_confidence,600,dual_confidence.zip,919dc914ee3a494d42a831164f255e057c7727eb37011334eb62bfb46ee9d005,5031957,local archive; bulk masks excluded from public release
+dual_full_asymmetric,600,dual_full_asymmetric.zip,298ef96730b651412a07afdbc854e7cf6ac79bc7afb3a764feb536f3bc64057d,5033085,local archive; bulk masks excluded from public release
+unet,600,unet.zip,fc173e1099f876648a2931d1071a38b17b9a3b5c279d1852750da796c6702431,5032342,local archive; bulk masks excluded from public release
+attention-unet,600,attention-unet.zip,9090f8f2413be94e0405b3412ae1f26a6f6accb9eb7464ed015ab03398fd7d1e,5027597,local archive; bulk masks excluded from public release
+maskvsc,600,maskvsc.zip,386a04bae36e05bce74ca17693318bb4c07f1e482c38e77cb25b6c9a359733f1,1693340,local archive; bulk masks excluded from public release

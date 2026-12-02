@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "method": "attention-unet",
+  "seed": 123,
+  "n_records": 200,
+  "n_groups": 197,
+  "checkpoint_hashes": {
+    "seg/best.pt": "18a764685baf5690eec7e10b62feef464330986b38e6705e6019000db4badfaa"
+  },
+  "metrics": {
+    "dice": 0.8502010091894179,
+    "iou": 0.747863015548516,
+    "cldice": 0.8703924206602567
+  },
+  "scope": "supplementary comparator on already-exposed FIVES V2; no model/threshold tuning"
+}

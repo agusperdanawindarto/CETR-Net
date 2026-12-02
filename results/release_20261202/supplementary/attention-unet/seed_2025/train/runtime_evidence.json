@@ -1,0 +1,5 @@
+[
+  "[{\"stream_name\":\"stdout\",\"time\":12.126016919,\"data\":\"GPU_RUNTIME_VERIFIED Tesla T4 2.11.0+cu130\\n\"}",
+  ",{\"stream_name\":\"stdout\",\"time\":101.078864775,\"data\":\"FROZEN_DATA_VERIFIED 1194\\n\"}",
+  ",{\"stream_name\":\"stdout\",\"time\":4251.86491011,\"data\":\"TRAIN_COMPLETE attention-unet 2025 0.8389213775595029\\n\"}"
+]

@@ -1,0 +1,6884 @@
+{
+  "method": "CETR-Net stage2 preliminary controlled experiment",
+  "status": "full_validation_only",
+  "seed": 42,
+  "variant": "break_only",
+  "config": {
+    "cdes": "break",
+    "evidence": "full",
+    "wr": 0.3,
+    "wd": 0.3
+  },
+  "epoch": 8,
+  "train_count": 508,
+  "validation_count": 90,
+  "train_loss_mean": 0.22288350825469325,
+  "train_samples_with_candidates": 508,
+  "train_action_candidate_counts": {
+    "restore": 1024,
+    "reject": 26
+  },
+  "val_mean_dice": 0.872706270422846,
+  "val_mean_cldice": 0.8943259348461495,
+  "val_mean_iou": 0.7766362124780356,
+  "val_backbone_mean_dice": 0.8750998130629492,
+  "val_mean_delta_dice": -0.002393542640102849,
+  "num_val_candidates": 862,
+  "validation_candidate_protocol": "prediction_only_before_metrics",
+  "seconds_elapsed": 1809.0,
+  "paired_scores": [
+    {
+      "dice": 0.8321425381798696,
+      "iou": 0.712548749713237,
+      "cldice": 0.8489082620788342,
+      "id": "official_train_371_g",
+      "base_dice": 0.8376187063250313,
+      "base_cldice": 0.8511499832867905,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8598600461549915,
+      "iou": 0.7541786367197701,
+      "cldice": 0.8734458588751595,
+      "id": "official_train_353_g",
+      "base_dice": 0.8659374300007466,
+      "base_cldice": 0.8778452656965897,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8782571428571428,
+      "iou": 0.7829453415516275,
+      "cldice": 0.8991310732671001,
+      "id": "official_train_306_g",
+      "base_dice": 0.879998854950906,
+      "base_cldice": 0.8992259990799834,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9072883462099519,
+      "iou": 0.8303118201595359,
+      "cldice": 0.9314303007136701,
+      "id": "official_train_402_g",
+      "base_dice": 0.908279542749991,
+      "base_cldice": 0.931713750882906,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8311506963052421,
+      "iou": 0.7110938912566189,
+      "cldice": 0.8670728100636019,
+      "id": "official_train_407_g",
+      "base_dice": 0.8322702396678618,
+      "base_cldice": 0.8670375783262217,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8892805166454429,
+      "iou": 0.8006387421692667,
+      "cldice": 0.9160332678288698,
+      "id": "official_train_546_n",
+      "base_dice": 0.8921707050464566,
+      "base_cldice": 0.9167497674365707,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8842823510634052,
+      "iou": 0.7925756383663544,
+      "cldice": 0.9202491739008939,
+      "id": "official_train_109_a",
+      "base_dice": 0.8868446368446369,
+      "base_cldice": 0.9209282362802372,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.7408941691417852,
+      "iou": 0.5884543761638734,
+      "cldice": 0.738636710294976,
+      "id": "official_train_270_d",
+      "base_dice": 0.7511272842338422,
+      "base_cldice": 0.7530252896984065,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8847106379344701,
+      "iou": 0.7932618683001531,
+      "cldice": 0.9002911081005838,
+      "id": "official_train_260_d",
+      "base_dice": 0.8895010276318794,
+      "base_cldice": 0.9031772008867602,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8302971810029356,
+      "iou": 0.7098459845984598,
+      "cldice": 0.8551653191849374,
+      "id": "official_train_278_d",
+      "base_dice": 0.8316986896052737,
+      "base_cldice": 0.8564557135350903,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8778507424061075,
+      "iou": 0.7823003747477659,
+      "cldice": 0.8899796936604673,
+      "id": "official_train_169_d",
+      "base_dice": 0.8828674160215089,
+      "base_cldice": 0.8946778170220956,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8668637371383093,
+      "iou": 0.7650167224080268,
+      "cldice": 0.8901676237579543,
+      "id": "official_train_582_n",
+      "base_dice": 0.8691956764533287,
+      "base_cldice": 0.8918513537721329,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8928190780708767,
+      "iou": 0.8063933900208567,
+      "cldice": 0.905631250029698,
+      "id": "official_train_35_a",
+      "base_dice": 0.8956969130028064,
+      "base_cldice": 0.9052028311156867,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8507569521491715,
+      "iou": 0.7402840059790733,
+      "cldice": 0.8767311018689677,
+      "id": "official_train_14_a",
+      "base_dice": 0.854774917301884,
+      "base_cldice": 0.876188223314974,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9028108368323928,
+      "iou": 0.8228440501145615,
+      "cldice": 0.9498523785088218,
+      "id": "official_train_199_d",
+      "base_dice": 0.9054075738125802,
+      "base_cldice": 0.9514567122948772,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9057505835877178,
+      "iou": 0.82774040039383,
+      "cldice": 0.9138692888992104,
+      "id": "official_train_494_n",
+      "base_dice": 0.9070153777079358,
+      "base_cldice": 0.914393983826091,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9036518283374124,
+      "iou": 0.8242418884271948,
+      "cldice": 0.9467194037468446,
+      "id": "official_train_446_g",
+      "base_dice": 0.9053267355552321,
+      "base_cldice": 0.9462325523192967,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8961895511937298,
+      "iou": 0.8119091467157765,
+      "cldice": 0.8958927131514859,
+      "id": "official_train_55_a",
+      "base_dice": 0.8975738802089221,
+      "base_cldice": 0.8960306462870894,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8864091082317073,
+      "iou": 0.7959960645078495,
+      "cldice": 0.9159370908010239,
+      "id": "official_train_598_n",
+      "base_dice": 0.8869716298552932,
+      "base_cldice": 0.9168884569862161,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8797276853252648,
+      "iou": 0.7852843583609846,
+      "cldice": 0.9068655147188747,
+      "id": "official_train_597_n",
+      "base_dice": 0.8829013531303278,
+      "base_cldice": 0.9115435134738943,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8977256501784804,
+      "iou": 0.8144337527757217,
+      "cldice": 0.9270730951919417,
+      "id": "official_train_203_d",
+      "base_dice": 0.8999979566398987,
+      "base_cldice": 0.9278615798726189,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8580935126472022,
+      "iou": 0.7514644862094215,
+      "cldice": 0.8580424424437236,
+      "id": "official_train_372_g",
+      "base_dice": 0.8607212340188994,
+      "base_cldice": 0.8620108680073405,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8125138837467605,
+      "iou": 0.6842499064721287,
+      "cldice": 0.793193833875877,
+      "id": "official_train_380_g",
+      "base_dice": 0.8162614882893566,
+      "base_cldice": 0.7951329357292896,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9043109503863465,
+      "iou": 0.8253395384177035,
+      "cldice": 0.9116337990489392,
+      "id": "official_train_139_a",
+      "base_dice": 0.9042638986446058,
+      "base_cldice": 0.911846727922232,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8953807578410393,
+      "iou": 0.8105823418910457,
+      "cldice": 0.9259601178883332,
+      "id": "official_train_469_n",
+      "base_dice": 0.8971087515948359,
+      "base_cldice": 0.9268165642456301,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8907777598859009,
+      "iou": 0.8030692658647864,
+      "cldice": 0.9277866586723996,
+      "id": "official_train_444_g",
+      "base_dice": 0.893659729592543,
+      "base_cldice": 0.9276288696377946,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8725349321177287,
+      "iou": 0.7738958470665788,
+      "cldice": 0.8962514168009916,
+      "id": "official_train_23_a",
+      "base_dice": 0.8772186415468518,
+      "base_cldice": 0.8998712037537132,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9032650368965659,
+      "iou": 0.8235979551947076,
+      "cldice": 0.9260818374845239,
+      "id": "official_train_501_n",
+      "base_dice": 0.9046197554247128,
+      "base_cldice": 0.9274423650188927,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8948576149062621,
+      "iou": 0.8097255097379676,
+      "cldice": 0.9223792373136903,
+      "id": "official_train_390_g",
+      "base_dice": 0.8950158336775437,
+      "base_cldice": 0.9225533665668697,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.863516158036706,
+      "iou": 0.759819434102755,
+      "cldice": 0.884411939249233,
+      "id": "official_train_370_g",
+      "base_dice": 0.8677642201106376,
+      "base_cldice": 0.8868017940035712,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8717962962962963,
+      "iou": 0.7727332414155341,
+      "cldice": 0.8594772813502171,
+      "id": "official_train_345_g",
+      "base_dice": 0.8748536054877029,
+      "base_cldice": 0.8604813855132538,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8887746401163665,
+      "iou": 0.7998194538478899,
+      "cldice": 0.9190491987681905,
+      "id": "official_train_79_a",
+      "base_dice": 0.8912263985356436,
+      "base_cldice": 0.9198513781147681,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9011587834927199,
+      "iou": 0.8201027088478576,
+      "cldice": 0.9248011997225357,
+      "id": "official_train_115_a",
+      "base_dice": 0.9035246857587145,
+      "base_cldice": 0.9287557042818376,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8525706119071796,
+      "iou": 0.7430350704686988,
+      "cldice": 0.869872705395198,
+      "id": "official_train_124_a",
+      "base_dice": 0.8529787874228976,
+      "base_cldice": 0.8699195635609682,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9155101664438194,
+      "iou": 0.8441884193520959,
+      "cldice": 0.9478666350486731,
+      "id": "official_train_134_a",
+      "base_dice": 0.9170359087971938,
+      "base_cldice": 0.948418976092509,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8283077722900962,
+      "iou": 0.7069437255046958,
+      "cldice": 0.8436617401968443,
+      "id": "official_train_242_d",
+      "base_dice": 0.8325161626242027,
+      "base_cldice": 0.8482253559097777,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8461225504599598,
+      "iou": 0.7332915458747943,
+      "cldice": 0.8556898763020362,
+      "id": "official_train_161_d",
+      "base_dice": 0.8475781867449474,
+      "base_cldice": 0.856606138867581,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8802229242415212,
+      "iou": 0.786075477723958,
+      "cldice": 0.8844486448025128,
+      "id": "official_train_238_d",
+      "base_dice": 0.8835373663360439,
+      "base_cldice": 0.8886073039041307,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8621202311584298,
+      "iou": 0.7576600497323724,
+      "cldice": 0.8959892481938189,
+      "id": "official_train_452_n",
+      "base_dice": 0.8633812949640288,
+      "base_cldice": 0.8973752943134466,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8941144773081068,
+      "iou": 0.8085106382978723,
+      "cldice": 0.8840870752873268,
+      "id": "official_train_168_d",
+      "base_dice": 0.8969340186469041,
+      "base_cldice": 0.8873018346771688,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9030473700090516,
+      "iou": 0.8232360275781135,
+      "cldice": 0.928389038202996,
+      "id": "official_train_481_n",
+      "base_dice": 0.9038395853006771,
+      "base_cldice": 0.9294675863862286,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9004148452136675,
+      "iou": 0.8188714453774695,
+      "cldice": 0.9145909679875623,
+      "id": "official_train_534_n",
+      "base_dice": 0.9017004373828439,
+      "base_cldice": 0.9153066273886024,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.868736326700698,
+      "iou": 0.7679415556510528,
+      "cldice": 0.8679890109631508,
+      "id": "official_train_108_a",
+      "base_dice": 0.8717063989962359,
+      "base_cldice": 0.8674558718051498,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8559350964917566,
+      "iou": 0.7481569893983009,
+      "cldice": 0.8830281307510431,
+      "id": "official_train_200_d",
+      "base_dice": 0.8585728384121166,
+      "base_cldice": 0.8832303153795625,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8833810819269566,
+      "iou": 0.7911258677935405,
+      "cldice": 0.9262606000967034,
+      "id": "official_train_428_g",
+      "base_dice": 0.8852036515162464,
+      "base_cldice": 0.9283051053329666,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8769157576375437,
+      "iou": 0.7808169440242058,
+      "cldice": 0.9262528368699331,
+      "id": "official_train_394_g",
+      "base_dice": 0.8782321720195971,
+      "base_cldice": 0.925839742411934,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8927191251438908,
+      "iou": 0.8062300438107968,
+      "cldice": 0.9170775451657999,
+      "id": "official_train_563_n",
+      "base_dice": 0.8937075879086983,
+      "base_cldice": 0.9174289156016557,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8496931360367483,
+      "iou": 0.738675045823514,
+      "cldice": 0.8735121729129,
+      "id": "official_train_283_d",
+      "base_dice": 0.849116328145608,
+      "base_cldice": 0.8726974390492085,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8850054644808744,
+      "iou": 0.7937348074962753,
+      "cldice": 0.9172401587249831,
+      "id": "official_train_562_n",
+      "base_dice": 0.8878946332071674,
+      "base_cldice": 0.9196804950372008,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8852095333075529,
+      "iou": 0.7940628765472669,
+      "cldice": 0.9193037121635723,
+      "id": "official_train_578_n",
+      "base_dice": 0.8864191997392226,
+      "base_cldice": 0.9199620493271683,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8628594483568075,
+      "iou": 0.7588053154431686,
+      "cldice": 0.9090464983554338,
+      "id": "official_train_83_a",
+      "base_dice": 0.8668435208724807,
+      "base_cldice": 0.9086977829564264,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.897485536270583,
+      "iou": 0.8140389117623315,
+      "cldice": 0.916061882542135,
+      "id": "official_train_6_a",
+      "base_dice": 0.8984048698124945,
+      "base_cldice": 0.9171464220132678,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8771552459967906,
+      "iou": 0.7811967891024082,
+      "cldice": 0.9078049437278298,
+      "id": "official_train_366_g",
+      "base_dice": 0.8797167390783757,
+      "base_cldice": 0.9078091472590003,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8834134328001338,
+      "iou": 0.7911777301927195,
+      "cldice": 0.9352382185886332,
+      "id": "official_train_437_g",
+      "base_dice": 0.8862033517416147,
+      "base_cldice": 0.9376137275789941,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8943699200422917,
+      "iou": 0.8089289983265598,
+      "cldice": 0.9272245157818182,
+      "id": "official_train_223_d",
+      "base_dice": 0.9007504316642316,
+      "base_cldice": 0.9280165728119577,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8968939145122695,
+      "iou": 0.8130662243205308,
+      "cldice": 0.9161484863779051,
+      "id": "official_train_279_d",
+      "base_dice": 0.8978926124096499,
+      "base_cldice": 0.9167833625870803,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9004482667694367,
+      "iou": 0.8189263973436636,
+      "cldice": 0.9275117820909283,
+      "id": "official_train_540_n",
+      "base_dice": 0.9047570644439927,
+      "base_cldice": 0.9284288333592452,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.7813656006914433,
+      "iou": 0.6411914893617021,
+      "cldice": 0.7915683196601394,
+      "id": "official_train_70_a",
+      "base_dice": 0.78223099020524,
+      "base_cldice": 0.7911010319463067,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8909587521072061,
+      "iou": 0.8033632200715742,
+      "cldice": 0.9263169730173019,
+      "id": "official_train_220_d",
+      "base_dice": 0.8934575047525471,
+      "base_cldice": 0.9269875036645359,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8764942693998274,
+      "iou": 0.780146252285192,
+      "cldice": 0.9062657585864959,
+      "id": "official_train_591_n",
+      "base_dice": 0.8773216633793557,
+      "base_cldice": 0.9067893322065437,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8230555971826765,
+      "iou": 0.6993251846193023,
+      "cldice": 0.8259701016670299,
+      "id": "official_train_187_d",
+      "base_dice": 0.8239954938039805,
+      "base_cldice": 0.8234494095070213,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.897378465476653,
+      "iou": 0.8138628637758063,
+      "cldice": 0.9194021605091792,
+      "id": "official_train_147_a",
+      "base_dice": 0.8986464858932736,
+      "base_cldice": 0.9204944676691926,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.902304619078546,
+      "iou": 0.8220022948938611,
+      "cldice": 0.9262481598373321,
+      "id": "official_train_489_n",
+      "base_dice": 0.9050731342402111,
+      "base_cldice": 0.9273088064983505,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8782575685679036,
+      "iou": 0.7829441624365482,
+      "cldice": 0.8938865738270415,
+      "id": "official_train_191_d",
+      "base_dice": 0.8789660338713042,
+      "base_cldice": 0.894942450153687,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9098157697462574,
+      "iou": 0.8345557592932156,
+      "cldice": 0.9525201014887366,
+      "id": "official_train_18_a",
+      "base_dice": 0.9123346312361955,
+      "base_cldice": 0.9525993366124921,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8072779020126042,
+      "iou": 0.6768549028519486,
+      "cldice": 0.8416712942225401,
+      "id": "official_train_143_a",
+      "base_dice": 0.8124488682847014,
+      "base_cldice": 0.8430564133416277,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.55245716133204,
+      "iou": 0.3816862088218872,
+      "cldice": 0.5662402843018428,
+      "id": "official_train_341_g",
+      "base_dice": 0.5544028753471655,
+      "base_cldice": 0.5659255006137952,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.895187165775401,
+      "iou": 0.8102656461053579,
+      "cldice": 0.9194689937951454,
+      "id": "official_train_525_n",
+      "base_dice": 0.8959468537732328,
+      "base_cldice": 0.9199074762572338,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8287378126792253,
+      "iou": 0.7075706214689266,
+      "cldice": 0.8036691795264546,
+      "id": "official_train_241_d",
+      "base_dice": 0.8322737306843268,
+      "base_cldice": 0.8065540967906637,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8880338121762924,
+      "iou": 0.7986202654011776,
+      "cldice": 0.8944023674001756,
+      "id": "official_train_367_g",
+      "base_dice": 0.8881370010260419,
+      "base_cldice": 0.8942749678584946,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9000436230964467,
+      "iou": 0.8182572015719075,
+      "cldice": 0.9363698795497941,
+      "id": "official_train_462_n",
+      "base_dice": 0.9021693907875186,
+      "base_cldice": 0.9378564459645058,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8655701703151648,
+      "iou": 0.7630050661065118,
+      "cldice": 0.8923828222613827,
+      "id": "official_train_451_n",
+      "base_dice": 0.8671284634760705,
+      "base_cldice": 0.8941252796522284,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8762535906868921,
+      "iou": 0.7797659087851473,
+      "cldice": 0.8904478604094388,
+      "id": "official_train_101_a",
+      "base_dice": 0.8791471580325227,
+      "base_cldice": 0.8932493092932273,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9037536464269845,
+      "iou": 0.8244105311387587,
+      "cldice": 0.9296010923344472,
+      "id": "official_train_559_n",
+      "base_dice": 0.9043547079488863,
+      "base_cldice": 0.9309244164441318,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8528157111045529,
+      "iou": 0.7434050514499533,
+      "cldice": 0.8694860817190806,
+      "id": "official_train_406_g",
+      "base_dice": 0.8565803219844097,
+      "base_cldice": 0.8735180800122525,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8961813540903232,
+      "iou": 0.8118961490910755,
+      "cldice": 0.9181449167879924,
+      "id": "official_train_66_a",
+      "base_dice": 0.8984594368976246,
+      "base_cldice": 0.9186038598873719,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9108554666911107,
+      "iou": 0.836307019020367,
+      "cldice": 0.9397112094212814,
+      "id": "official_train_271_d",
+      "base_dice": 0.9147437955869535,
+      "base_cldice": 0.9427542959526272,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9036589798473406,
+      "iou": 0.8242531403101632,
+      "cldice": 0.9289659850012046,
+      "id": "official_train_528_n",
+      "base_dice": 0.9051494345718901,
+      "base_cldice": 0.9294654294810126,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8865062400882576,
+      "iou": 0.7961525759577279,
+      "cldice": 0.8957153384079775,
+      "id": "official_train_11_a",
+      "base_dice": 0.890042353374459,
+      "base_cldice": 0.8985990038841599,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.824718580041317,
+      "iou": 0.7017254367399648,
+      "cldice": 0.8522266045612278,
+      "id": "official_train_218_d",
+      "base_dice": 0.8271099959940121,
+      "base_cldice": 0.8529899269962531,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8843378905701693,
+      "iou": 0.7926626742489055,
+      "cldice": 0.8983476817832882,
+      "id": "official_train_190_d",
+      "base_dice": 0.8872867301908537,
+      "base_cldice": 0.898992439468019,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9007437194621005,
+      "iou": 0.8194154899107108,
+      "cldice": 0.9104215958475403,
+      "id": "official_train_17_a",
+      "base_dice": 0.9022382577885322,
+      "base_cldice": 0.9118832530558061,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.88276682978442,
+      "iou": 0.7901415786732326,
+      "cldice": 0.8967876145679723,
+      "id": "official_train_1_a",
+      "base_dice": 0.8849709910721382,
+      "base_cldice": 0.8982299142318652,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8636258926514628,
+      "iou": 0.7599882058086392,
+      "cldice": 0.885876723737027,
+      "id": "official_train_170_d",
+      "base_dice": 0.8638019089082385,
+      "base_cldice": 0.8859453747861956,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.906991921543726,
+      "iou": 0.8298153885876581,
+      "cldice": 0.9419424562089151,
+      "id": "official_train_557_n",
+      "base_dice": 0.9079844292181143,
+      "base_cldice": 0.9436334609594493,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.87682693904667,
+      "iou": 0.7806735425677425,
+      "cldice": 0.892409335330782,
+      "id": "official_train_73_a",
+      "base_dice": 0.8788475898116651,
+      "base_cldice": 0.8951123094343514,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.9000196957014132,
+      "iou": 0.818218442256043,
+      "cldice": 0.9224354837009577,
+      "id": "official_train_195_d",
+      "base_dice": 0.9043141319907202,
+      "base_cldice": 0.9257712002233418,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8721773415313353,
+      "iou": 0.77333398523444,
+      "cldice": 0.9012195238137831,
+      "id": "official_train_386_g",
+      "base_dice": 0.8738166864460575,
+      "base_cldice": 0.9021006262966406,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8600871166720262,
+      "iou": 0.7545263373852388,
+      "cldice": 0.8850622731901646,
+      "id": "official_train_438_g",
+      "base_dice": 0.8642065131981025,
+      "base_cldice": 0.891362898957126,
+      "n_candidates": 12
+    },
+    {
+      "dice": 0.8959531916559039,
+      "iou": 0.811520737327189,
+      "cldice": 0.921700961887486,
+      "id": "official_train_359_g",
+      "base_dice": 0.8970576742732104,
+      "base_cldice": 0.9229829629837695,
+      "n_candidates": 12
+    }
+  ],
+  "candidate_scores": [
+    {
+      "sample": "official_train_371_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.15438221395015717,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_371_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6595110297203064,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_371_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5932141542434692,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_371_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.7645468711853027,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_371_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8426857590675354,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_371_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.26126188039779663,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_371_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.25789257884025574,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_371_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3126921057701111,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_371_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5969233512878418,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_371_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.284435898065567,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9362876415252686,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6012766361236572,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22596494853496552,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.36915168166160583,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.055734455585479736,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05385664105415344,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.38709160685539246,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.35850322246551514,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20153562724590302,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.231432244181633,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_353_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.18929681181907654,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.974936842918396,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9831656217575073,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2650936543941498,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2653779685497284,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.44320374727249146,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22197557985782623,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.13385069370269775,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1944580078125,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22266604006290436,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_306_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5922955870628357,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_402_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9302657246589661,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_402_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.29608985781669617,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_402_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28211840987205505,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_402_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.25364184379577637,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_402_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.26330676674842834,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_402_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21205583214759827,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_402_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6479975581169128,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_402_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2192797213792801,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9371346235275269,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9095056653022766,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3814432919025421,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08636955916881561,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03848152235150337,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03913573920726776,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3241575360298157,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.447333961725235,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.38738712668418884,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3135526180267334,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_407_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.37775304913520813,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8146565556526184,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04177037626504898,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05425970256328583,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.047190770506858826,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9500275254249573,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2957821190357208,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2377743273973465,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.33387690782546997,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3165688216686249,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_546_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24315381050109863,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6242673993110657,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.921455442905426,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06598153710365295,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5423425436019897,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.4344281256198883,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.09323374181985855,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4236997365951538,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.30286428332328796,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5620536804199219,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3145882487297058,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_109_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3126424252986908,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9226527214050293,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6465889811515808,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6581343412399292,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6555017232894897,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.7966710925102234,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8641073107719421,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.27229228615760803,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.15499509871006012,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.17249687016010284,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19464978575706482,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6573500037193298,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_270_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5959812998771667,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_260_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.36356469988822937,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_260_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3635578155517578,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_260_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03219598904252052,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_260_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.031311582773923874,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_260_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.44147729873657227,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_260_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5616472959518433,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_260_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28786829113960266,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_260_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2855175733566284,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_260_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3206731379032135,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04988215118646622,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.31525564193725586,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.1959507018327713,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.2795672118663788,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.2551761865615845,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.27625128626823425,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5172950625419617,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.285414457321167,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5659583806991577,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_278_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.172055184841156,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5535432696342468,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6076130867004395,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6057718396186829,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6313101649284363,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6058341860771179,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.12064404040575027,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5012036561965942,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5183634161949158,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2372501641511917,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2140822857618332,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.29404184222221375,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_169_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.37472161650657654,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.37776803970336914,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.028020180761814117,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03452826291322708,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4819440245628357,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5948047041893005,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.7069770097732544,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5843938589096069,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20554356276988983,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5728864073753357,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_582_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2308577597141266,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_35_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9573639631271362,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_35_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6748554110527039,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_35_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6811293363571167,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_35_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6904053688049316,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_35_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.44001418352127075,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_35_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6898612380027771,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_35_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.13251164555549622,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_35_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20303012430667877,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_35_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.23712827265262604,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9775112867355347,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5256499648094177,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11605672538280487,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2972376048564911,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8323982357978821,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6877223253250122,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3342483937740326,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.29419732093811035,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24233964085578918,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3969082534313202,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.32618248462677,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_14_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2703624665737152,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_199_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.13035161793231964,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_199_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9883663058280945,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_199_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4370305836200714,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_199_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04117611423134804,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_199_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.031627409160137177,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_199_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.33980223536491394,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_199_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19116827845573425,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_199_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21501603722572327,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_199_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.43582767248153687,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_494_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07063067704439163,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_494_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9715357422828674,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_494_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04345652833580971,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_494_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07738368958234787,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_494_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.42942720651626587,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_494_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2681129276752472,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_494_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1228053867816925,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_494_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.42260313034057617,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.09014266729354858,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11736670881509781,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8411113619804382,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.7219067215919495,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9814513325691223,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.44558247923851013,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.18055769801139832,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5636959671974182,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2610875964164734,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3003683090209961,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_446_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19214677810668945,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04297121986746788,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11004623770713806,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.15775902569293976,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05518009141087532,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.30199524760246277,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5451186299324036,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.17989757657051086,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24292324483394623,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3540200889110565,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_55_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3280481696128845,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03809588775038719,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.042323991656303406,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.02931019477546215,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.032359395176172256,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.027851907536387444,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.029782118275761604,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2866751253604889,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5889983177185059,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1746543049812317,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4333861172199249,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_598_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.34019485116004944,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_597_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.042269233614206314,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_597_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.036921028047800064,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_597_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.31764456629753113,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_597_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04569236561655998,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_597_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5368466973304749,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_597_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.15785594284534454,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_597_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.18288154900074005,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_597_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5952459573745728,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_597_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5193277597427368,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.09796927869319916,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6565040349960327,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8821778297424316,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.23654237389564514,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.38991913199424744,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.4121924638748169,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1370028406381607,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3672962188720703,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.141085684299469,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19030208885669708,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_203_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5610080361366272,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_372_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2814689874649048,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_372_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07961883395910263,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_372_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.10969890654087067,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_372_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06976282596588135,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_372_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07898303121328354,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_372_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3138885796070099,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_372_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5921775102615356,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_372_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5497003197669983,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_372_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1756373792886734,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9135767817497253,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5733423829078674,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6414042711257935,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06836441159248352,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1421833634376526,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6055623292922974,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6350513696670532,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5349991917610168,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.27705687284469604,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_380_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.378116250038147,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19476903975009918,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.36180123686790466,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06271358579397202,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.062160734087228775,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.37147873640060425,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.30085909366607666,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19712606072425842,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22226352989673615,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22441986203193665,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_139_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4024490714073181,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_469_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9321200847625732,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_469_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.051814932376146317,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_469_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.20896826684474945,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_469_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2916693389415741,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_469_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22270509600639343,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_469_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5742113590240479,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_469_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2103358656167984,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_469_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5165020823478699,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_444_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.37744900584220886,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_444_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.575304388999939,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_444_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9513300657272339,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_444_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.897693932056427,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_444_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.754802405834198,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_444_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28846707940101624,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_444_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.37279653549194336,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_444_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5914362668991089,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_444_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4339650273323059,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_23_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8760995864868164,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_23_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08186477422714233,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_23_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05093652755022049,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_23_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0687948614358902,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_23_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08298193663358688,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_23_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.341852068901062,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_23_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.222571462392807,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_23_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5792276859283447,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_501_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08524567633867264,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_501_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22007542848587036,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_501_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20524320006370544,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_501_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2733670175075531,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_501_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.34483182430267334,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_501_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2688297629356384,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_501_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16328781843185425,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_501_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5368403196334839,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.13309325277805328,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.09914776682853699,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.059633221477270126,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05664977431297302,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1084713414311409,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.23190021514892578,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16476771235466003,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.14735671877861023,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2729931175708771,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16289319097995758,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_390_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3450046479701996,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.360404372215271,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8112701773643494,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8853508234024048,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5276191234588623,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8592556715011597,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9399972558021545,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5309920907020569,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2483714073896408,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24617554247379303,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_370_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2638886272907257,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_345_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9532334804534912,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_345_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8707284331321716,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_345_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6392142176628113,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_345_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05347539857029915,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_345_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21462202072143555,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_345_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1666722595691681,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_345_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16662661731243134,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_345_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.17100781202316284,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_345_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.30928775668144226,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_79_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.3329981863498688,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_79_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.44790735840797424,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_79_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.3632694482803345,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_79_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.052200913429260254,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_79_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3623492419719696,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_79_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.43589720129966736,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_79_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1764591634273529,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.18867707252502441,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9893605709075928,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.7954934239387512,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03411154821515083,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.18370485305786133,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.150425523519516,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16829641163349152,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6115537285804749,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3409707844257355,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_115_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3269103169441223,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_124_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.42417117953300476,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_124_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.08883742988109589,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_124_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.18189431726932526,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_124_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.2310776561498642,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_124_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6133161783218384,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_124_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.23135827481746674,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_124_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.36149489879608154,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_124_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3590385913848877,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_124_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.253706693649292,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04297121986746788,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11004623770713806,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.15775902569293976,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9327265024185181,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05518009141087532,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.30199524760246277,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.17989757657051086,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24292324483394623,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3540200889110565,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_134_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3280481696128845,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_242_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8579670190811157,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_242_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.619253933429718,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_242_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.40248537063598633,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_242_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22483943402767181,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_242_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2291121780872345,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_242_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.292025625705719,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_242_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6006622910499573,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_161_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.23424652218818665,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_161_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.02776160091161728,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_161_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.027702804654836655,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_161_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.02901282347738743,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_161_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2152867317199707,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_161_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4857572615146637,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_161_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5339243412017822,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_238_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.46483635902404785,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_238_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.20088420808315277,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_238_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.09306420385837555,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_238_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3835267722606659,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_238_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.17804664373397827,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_238_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20545770227909088,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_238_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5152882933616638,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2849351167678833,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.045358069241046906,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.13708531856536865,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05473693087697029,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0641201063990593,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.45063042640686035,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.27761173248291016,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.33870819211006165,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.34930071234703064,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_452_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5799656510353088,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_168_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5283192992210388,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_168_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03338737040758133,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_168_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.09354643523693085,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_168_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.23683340847492218,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_168_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2009442299604416,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_168_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.17565733194351196,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_168_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4557463526725769,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_168_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5864375233650208,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_481_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06365262717008591,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_481_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04125833138823509,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_481_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.13329161703586578,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_481_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.168198361992836,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_481_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.33531975746154785,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_481_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21903546154499054,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_481_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.27839943766593933,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_481_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5788822770118713,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_481_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5985365509986877,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_534_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.4407821595668793,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_534_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9148339033126831,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_534_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8909812569618225,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_534_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.09147816151380539,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_534_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.10985051095485687,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_534_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.43602171540260315,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_534_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21286699175834656,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_534_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.13311271369457245,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_534_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4839443862438202,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_108_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.060262564569711685,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_108_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9378125071525574,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_108_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2254776656627655,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_108_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.32650285959243774,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_108_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20230254530906677,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_108_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22497932612895966,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_200_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03729867562651634,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_200_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.43790948390960693,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_200_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.43080422282218933,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_200_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9919713735580444,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_200_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5553536415100098,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_200_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1716930866241455,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_200_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1984090954065323,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_200_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1609085351228714,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_428_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04073420539498329,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_428_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0418558232486248,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_428_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07899413257837296,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_428_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.37504538893699646,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_428_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3503391742706299,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_428_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3415522575378418,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_428_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5825655460357666,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_428_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.35739579796791077,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.14065274596214294,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8302146792411804,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.063201405107975,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.10666537284851074,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05455105006694794,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.46880990266799927,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.40593430399894714,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.26079878211021423,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2408469021320343,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2745034992694855,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_394_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19676630198955536,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06530879437923431,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8650872111320496,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.27782949805259705,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.048971936106681824,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03009222261607647,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03943261876702309,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28269854187965393,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1544872224330902,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.37834542989730835,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21310585737228394,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5335376858711243,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_563_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.30781179666519165,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.1221204623579979,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.23716120421886444,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8419850468635559,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.040423568338155746,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0373314805328846,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.300603449344635,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3360929489135742,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2702336609363556,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24444587528705597,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.42294225096702576,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_283_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3004530966281891,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_562_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2935488522052765,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_562_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8789253830909729,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_562_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8668525218963623,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_562_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05329534411430359,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_562_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2981227934360504,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_562_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.18118196725845337,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_562_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5471827983856201,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_562_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.26489824056625366,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07723178714513779,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28029170632362366,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.7763990163803101,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1228695958852768,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05976320430636406,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3051210343837738,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5759794116020203,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.35254842042922974,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3633444607257843,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3641069531440735,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_578_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3379562497138977,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8909286260604858,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.026010705158114433,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.7921403646469116,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8056036233901978,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04433566704392433,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04082273319363594,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.31031447649002075,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.42559748888015747,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28499966859817505,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.30294618010520935,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3916712999343872,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_83_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3756222128868103,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.02712966501712799,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.024466345086693764,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03650377690792084,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03739757835865021,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.02718883752822876,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.027613257989287376,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.215140700340271,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2141513079404831,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2947373390197754,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20450705289840698,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_6_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6202146410942078,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2664985954761505,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16617868840694427,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8906556963920593,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8858180046081543,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8551371097564697,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.26755982637405396,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3990256190299988,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.39412736892700195,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.29209938645362854,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_366_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28429386019706726,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_437_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.44378411769866943,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_437_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9737618565559387,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_437_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9564650654792786,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_437_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11926290392875671,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_437_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24815072119235992,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_437_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5761093497276306,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_437_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2294028252363205,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_223_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3889665901660919,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_223_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5610010623931885,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_223_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.386737197637558,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_223_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.38067135214805603,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_223_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.43780407309532166,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_223_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1738617718219757,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_223_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.36959007382392883,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_223_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5699132084846497,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_279_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.027158331125974655,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_279_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.023259175941348076,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_279_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11517760902643204,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_279_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.040800102055072784,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_279_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2272387593984604,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_279_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19455255568027496,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_279_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19713261723518372,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_279_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.18938370048999786,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_279_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21503636240959167,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_540_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3032204508781433,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_540_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.943284273147583,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_540_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6625365018844604,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_540_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.038223396986722946,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_540_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.7072890996932983,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_540_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.26404547691345215,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_540_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5612912774085999,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_540_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.362600713968277,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9321603775024414,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8678111433982849,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.030415004119277,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.029192661866545677,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.027500594034790993,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.07465025782585144,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.4727465808391571,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.34605154395103455,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.32706841826438904,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.29873284697532654,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2636542022228241,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_70_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1912153661251068,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.49953943490982056,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08077533543109894,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0799797847867012,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4004936218261719,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6762228608131409,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.09610975533723831,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.39095044136047363,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.12153574079275131,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.14909525215625763,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_220_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4101366102695465,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03511945158243179,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0366131067276001,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1015012189745903,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21199724078178406,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4019463062286377,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2982703745365143,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.15488189458847046,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5899152755737305,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.41909894347190857,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_591_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24648302793502808,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.1689131259918213,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8490568399429321,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9280076026916504,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9185056090354919,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3110103905200958,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5504416823387146,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1689005345106125,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.14416153728961945,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6113596558570862,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_187_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5650478601455688,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11088258028030396,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2652040421962738,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08098222315311432,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20222245156764984,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07269653677940369,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2921949326992035,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1676449328660965,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2712189257144928,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20026490092277527,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21877014636993408,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_147_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.29599136114120483,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_489_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.039921633899211884,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_489_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9250749945640564,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_489_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07135593146085739,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_489_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.051890816539525986,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_489_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05142921209335327,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_489_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4279058873653412,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_489_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.17094841599464417,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_489_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1706688404083252,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_489_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.14982682466506958,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.38336893916130066,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.037862516939640045,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03132428601384163,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03801454231142998,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.02828354202210903,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.18740852177143097,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3312828540802002,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3317068815231323,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5886082053184509,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_191_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16314475238323212,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.09331738203763962,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9260590672492981,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.48571088910102844,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5403386354446411,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1016683578491211,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6015678644180298,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3593902885913849,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3455207943916321,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4432615637779236,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.35935795307159424,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_18_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4316749572753906,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_143_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9578664302825928,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_143_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05609922111034393,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_143_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.291314035654068,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_143_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2520972490310669,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_143_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2796306014060974,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_143_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3493402898311615,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_143_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.540877640247345,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8504018783569336,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.45871293544769287,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2696206867694855,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.23667937517166138,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5753042697906494,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.46726173162460327,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5894545316696167,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3556312322616577,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3523654043674469,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3827812373638153,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_341_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2913541793823242,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04827364906668663,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05357928201556206,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04666109383106232,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04446525126695633,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9953115582466125,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6260929703712463,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3566814661026001,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.15603670477867126,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5620607733726501,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2932191789150238,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.12608905136585236,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_525_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2508791983127594,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.11819079518318176,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.16498389840126038,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.18125055730342865,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.35143813490867615,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3310169577598572,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9520283937454224,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3522363603115082,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.23154480755329132,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22547248005867004,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4356013238430023,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5526465773582458,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_241_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5878763198852539,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.34402647614479065,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06910237669944763,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06785643845796585,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06575793772935867,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0700191780924797,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0659555047750473,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2783077359199524,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.36915290355682373,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21360833942890167,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.30148500204086304,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.17918767035007477,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_367_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2289966195821762,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_462_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.41998401284217834,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_462_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04382525011897087,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_462_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04074811190366745,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_462_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20846420526504517,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_462_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.37805622816085815,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_462_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5678622126579285,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_462_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.13320742547512054,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_462_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20883841812610626,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_462_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2564181685447693,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16351847350597382,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8395038843154907,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08580094575881958,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11680052429437637,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04246028512716293,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6366129517555237,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5437114238739014,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.41249337792396545,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5920636057853699,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3788817822933197,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_451_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5421285033226013,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.32670077681541443,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.21205994486808777,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1336139738559723,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.02640421688556671,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.9583849310874939,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04340120404958725,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20378105342388153,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.42875006794929504,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2593141496181488,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_101_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16523700952529907,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_559_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2622295916080475,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_559_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8973953127861023,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_559_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03519018366932869,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_559_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03351346403360367,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_559_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.32813799381256104,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_559_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5743700265884399,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_559_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.45869070291519165,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_559_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.25218015909194946,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_406_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.39077332615852356,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_406_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11767604202032089,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_406_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06876680999994278,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_406_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3205257058143616,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_406_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6190505623817444,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_406_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6121621131896973,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_406_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3950248956680298,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.038768503814935684,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.6171892285346985,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8882623910903931,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08795721083879471,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0408492349088192,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06560936570167542,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3114999532699585,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24698761105537415,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4819655120372772,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22777588665485382,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.45824453234672546,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_66_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5686643123626709,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_271_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06463298946619034,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_271_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0665230080485344,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_271_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8854796290397644,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_271_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.948502779006958,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_271_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9532163739204407,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_271_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.29213854670524597,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_271_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.46299540996551514,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_271_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5833876729011536,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_271_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.16604825854301453,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_528_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.02303817681968212,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_528_n",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.7887046337127686,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_528_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20235811173915863,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_528_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1729707270860672,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_528_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4546339809894562,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_528_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20825184881687164,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.9953804016113281,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.991881787776947,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6953108906745911,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.43264850974082947,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.41293469071388245,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.029794493690133095,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3969880938529968,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5811822414398193,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2816498577594757,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5147640705108643,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_11_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4872661232948303,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_218_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.052867788821458817,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_218_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04049980640411377,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_218_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2482190728187561,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_218_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.19046807289123535,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_218_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.572689414024353,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_218_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2385719269514084,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_190_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.8154920339584351,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_190_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.7407921552658081,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_190_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04541914537549019,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_190_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05747847259044647,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_190_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2858901619911194,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_190_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20191533863544464,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_190_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.35602274537086487,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_190_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5619556903839111,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_190_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5995057225227356,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_17_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07472974061965942,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_17_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.033074356615543365,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_17_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0343390591442585,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_17_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.770392894744873,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_17_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22018161416053772,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_17_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2131941169500351,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_17_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28187182545661926,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_17_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1199786365032196,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_17_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5873448848724365,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_1_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08007607609033585,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_1_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05890180170536041,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_1_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.0890163704752922,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_1_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1127435639500618,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_1_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.30001407861709595,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_1_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3415592312812805,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_1_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2737646996974945,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_1_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.24661462008953094,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_1_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3040483295917511,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_170_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.13562802970409393,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_170_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06345652788877487,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_170_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04089104011654854,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_170_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28246235847473145,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_170_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3678053915500641,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_170_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1731075495481491,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_170_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4047113060951233,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_170_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.25685393810272217,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_170_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.31161314249038696,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.28999197483062744,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3169826865196228,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.36727190017700195,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.027193112298846245,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.028299963101744652,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03179694339632988,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.35569310188293457,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3427932858467102,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5737118721008301,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.566870391368866,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5969780683517456,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_557_n",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5954182744026184,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.03856572136282921,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.041327182203531265,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8467162847518921,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8477746248245239,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2511906325817108,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2519383728504181,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5877382159233093,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.6608962416648865,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.22904442250728607,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_73_a",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.4955783486366272,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.4858686625957489,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.388613224029541,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.48026812076568604,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.04932196065783501,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.42097365856170654,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5785970091819763,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1596912443637848,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2542838752269745,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.34934350848197937,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_195_d",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5328191518783569,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "restore",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.8938004970550537,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.05293004587292671,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2757026255130768,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.11421473324298859,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.038008302450180054,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.372085303068161,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.15921922028064728,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3884388506412506,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.1585371494293213,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_386_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5830819606781006,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.38611704111099243,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.15395665168762207,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.12283876538276672,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.10067576915025711,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08672846108675003,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.08463086187839508,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5246819257736206,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.5653302669525146,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5483715534210205,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_438_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.7444063425064087,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_359_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3331717550754547,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_359_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.034426577389240265,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_359_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.3153165876865387,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_359_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.060389015823602676,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_359_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.06520108133554459,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_359_g",
+      "kind": "restore",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.07456330955028534,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_359_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.20128753781318665,
+      "accepted": false
+    },
+    {
+      "sample": "official_train_359_g",
+      "kind": "reject",
+      "ground_truth_action_label": 1.0,
+      "acceptance_probability": 0.5608413815498352,
+      "accepted": true
+    },
+    {
+      "sample": "official_train_359_g",
+      "kind": "reject",
+      "ground_truth_action_label": 0.0,
+      "acceptance_probability": 0.2033725380897522,
+      "accepted": false
+    }
+  ],
+  "limitations": [
+    "Backbone is frozen during refiner stage and each seed must use its independently-trained matching backbone",
+    "FIVES validation, NOT official held-out test",
+    "Head-only optimization, not end-to-end training",
+    "No independent MaskVSC baseline run",
+    "Candidate 2D annotations are not 3D topology"
+  ]
+}

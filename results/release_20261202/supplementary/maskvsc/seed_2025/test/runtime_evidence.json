@@ -1,0 +1,6 @@
+[
+  "[{\"stream_name\":\"stdout\",\"time\":11.27164655,\"data\":\"GPU_RUNTIME_VERIFIED Tesla T4 2.11.0+cu130\\n\"}",
+  ",{\"stream_name\":\"stdout\",\"time\":15.623625215,\"data\":\"FROZEN_CHECKPOINT_TRANSPORT_VERIFIED\\n\"}",
+  ",{\"stream_name\":\"stdout\",\"time\":69.153688358,\"data\":\"FROZEN_DATA_VERIFIED 402\\n\"}",
+  ",{\"stream_name\":\"stdout\",\"time\":93.992318335,\"data\":\"TEST_COMPLETE maskvsc 2025\\n\"}"
+]

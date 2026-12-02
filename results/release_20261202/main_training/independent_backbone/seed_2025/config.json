@@ -1,0 +1,16 @@
+{
+  "seed": 2025,
+  "epochs": 45,
+  "size": 512,
+  "train_images": 508,
+  "validation_images": 90,
+  "train_split_sha256": "6ba5d20deae849c6f6dab031236aa77092b304b8efa89a421bede8b0710889a6",
+  "validation_split_sha256": "6b8173d0c3bf1b180cf6b3d7719bec2de6a1b12cdeef405461337900acdd532d",
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "batch_size": 4,
+  "augmentation": "train-only horizontal-vertical flips and RGB contrast 0.9-1.1 brightness +-0.05",
+  "loss": "BCE+softDice",
+  "selection": "validation Dice",
+  "official_test_access": false
+}

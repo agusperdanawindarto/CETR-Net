@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETE",
+  "method": "attention-unet",
+  "seed": 2025,
+  "validation_best": 0.8389213775595029,
+  "checkpoints": {
+    "seg/best.pt": "e1735e72e8c1a61b4697db090fb3c5e0deaf25bdb992174e776e671121f9b9ca"
+  }
+}

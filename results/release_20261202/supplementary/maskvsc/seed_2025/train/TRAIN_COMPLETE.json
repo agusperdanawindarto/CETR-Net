@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE",
+  "method": "maskvsc",
+  "seed": 2025,
+  "validation_best": 0.13618887228876703,
+  "checkpoints": {
+    "vig/best.pt": "67c588fbf9d77a729a51265349a91b121c8368275bfb4a1761c97e2637cc0a79",
+    "seg/best.pt": "6c62a30affc95efa8c304609df58d9631167cf825bba8f45160d303dbba7b390"
+  }
+}

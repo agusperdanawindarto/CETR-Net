@@ -1,0 +1,22 @@
+{
+  "method": "attention-unet",
+  "seed": 2025,
+  "train": 508,
+  "validation": 90,
+  "input": 512,
+  "effective_batch": 4,
+  "lr": 0.0001,
+  "epoch_budget_seg": 45,
+  "epoch_budget_vig": 0,
+  "threshold": 0.5,
+  "selection": "validation soft Dice only",
+  "official_test_mounted": false,
+  "upstream_commit": "5e60565b5ec63cb91295e06b9b502d6350e89d76",
+  "capacity_matched_to_cetr": false,
+  "model_params": 7895349,
+  "note": "Adapted common-budget comparator; author MaskVSC uses TopoMask, Connect_Loss and ViG, 45+8 rather than original 200+200; no direct claim of exact reproduction.",
+  "protocol_revision": "stable-fp32-v1",
+  "amp": false,
+  "bce": "BCEWithLogitsLoss",
+  "grad_clip_norm": 5.0
+}

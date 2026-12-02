@@ -1,8 +1,22 @@
 # CETR-Net — Counterfactual Evidence-Constrained Topology Refinement
 
-**Executed research evidence | FIVES V2 | audit 23 November 2026 | manuscript format IEEE Access**
+**Executed research evidence | FIVES V2 | evidence update 2 December 2026 | manuscript format IEEE Access**
 
 > **Negative primary result.** On the locked FIVES V2 official held-out test, the predeclared \`dual_full_asymmetric\` CETR-Net configuration did **not** outperform the independent backbone: mean Dice 0.849389 versus 0.851540, mean difference -0.002152 over seeds 42, 123 and 2025. The code and numeric evidence are archived without post-test model selection.
+
+## Latest experiment evidence - 2 December 2026
+
+**33/33 configurations complete (6,600 predictions verified locally).** The predeclared 24-configuration primary suite remains unchanged. Nine supplementary baselines (U-Net, Attention U-Net and adapted MaskVSC, three seeds each) have been evaluated on the already-exposed FIVES V2 test. The adapted MaskVSC ViG stage failed to converge satisfactorily; these low scores cannot establish superiority. No training or threshold was selected on the test set.
+
+- [Complete release and results table](results/release_20261202/README.md)
+- [All 33 configuration metrics](results/release_20261202/per_configuration_metrics.csv)
+- [6,600 per-record metric rows](results/release_20261202/per_record_all_6600.csv)
+- [Training stage evidence](results/release_20261202/training_stage_summary.csv)
+- [Prediction SHA-256 manifest](results/release_20261202/prediction_sha256_manifest.csv)
+- [New figures](figures/release_20261202/)
+- [Cross-account final test verification](results/release_20261202/final_test_migration.json)
+
+Full prediction masks and checkpoint binaries are archived locally, not publicly distributed. The V5 manuscript is historical and requires revision to reflect supplementary evidence. Scientific audit is pending.
 
 ## Coverage
 
@@ -14,7 +28,7 @@
 | Mean backbone Dice / IoU / clDice | 0.851540 / 0.749034 / 0.871657 |
 | Mean primary proposed Dice / IoU / clDice | 0.849389 / 0.745639 / 0.870490 |
 | External cross-dataset transfer | NOT RUN; no generalization claim |
-| Matched-capacity MaskVSC / U-Net / Attention U-Net | NOT RUN; no SOTA claim |
+| Supplementary U-Net / Attention U-Net / adapted MaskVSC | 9/9 completed; not capacity-matched or independent SOTA confirmation |
 | Full candidate-level topology-error benchmark or complexity analysis | NOT COMPLETE; cannot claim mechanistic superiority |
 
 ## Protocol (frozen before official test)

@@ -1,0 +1,40 @@
+{
+  "migration": {
+    "checkpoint_hashes": {
+      "vig/best.pt": "67c588fbf9d77a729a51265349a91b121c8368275bfb4a1761c97e2637cc0a79",
+      "seg/best.pt": "6c62a30affc95efa8c304609df58d9631167cf825bba8f45160d303dbba7b390"
+    },
+    "transport_hashes": {
+      "TRAIN_COMPLETE.json": "9371f87ef5748116196aedba8eed67896f995075ad02e2be5504fbfa5ba20cb3",
+      "config.json": "daedcca6a24e721a73e95bcf67f2416d6cfc545a5f1e8c3d74570e931d46a9bb",
+      "seg/best.pt": "6c62a30affc95efa8c304609df58d9631167cf825bba8f45160d303dbba7b390",
+      "vig/best.pt": "67c588fbf9d77a729a51265349a91b121c8368275bfb4a1761c97e2637cc0a79"
+    },
+    "archive_sha256": "d8e3f82f7348a38bf6956161c967417f3437fbc45f5a5c566ed82bd5fa82d73d",
+    "source_script_sha256": "7b1e04087733016873040602d882c3dfd32614438b92f7a0ba8f1cda120cb963",
+    "migrated_script_sha256": "1ff791281cd683bdbd8bffbf8aa68595f94f8fefb897a23a5a16e48edaddf79a",
+    "protocol": "stable-fp32-v1",
+    "changes": "checkpoint transport only; model, scoring, threshold, dataset hash gates unchanged"
+  },
+  "test": {
+    "status": "COMPLETE",
+    "method": "maskvsc",
+    "seed": 2025,
+    "n_records": 200,
+    "n_groups": 197,
+    "checkpoint_hashes": {
+      "vig/best.pt": "67c588fbf9d77a729a51265349a91b121c8368275bfb4a1761c97e2637cc0a79",
+      "seg/best.pt": "6c62a30affc95efa8c304609df58d9631167cf825bba8f45160d303dbba7b390"
+    },
+    "metrics": {
+      "dice": 6.428773945425e-05,
+      "iou": 6.428773945425e-05,
+      "cldice": 1.0004628834329078e-05
+    },
+    "scope": "supplementary comparator on already-exposed FIVES V2; no model/threshold tuning"
+  },
+  "validated_total": 33,
+  "mask_total": 6600,
+  "validated_at": "2026-12-02T19:21:45.862693+07:00",
+  "hardware": "Kaggle GPU, cross-account frozen checkpoint transport"
+}

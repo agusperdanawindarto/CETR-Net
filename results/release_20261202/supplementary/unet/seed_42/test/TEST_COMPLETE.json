@@ -1,0 +1,16 @@
+{
+  "status": "COMPLETE",
+  "method": "unet",
+  "seed": 42,
+  "n_records": 200,
+  "n_groups": 197,
+  "checkpoint_hashes": {
+    "seg/best.pt": "7fe1fb2a0eaad6107b546c2173315d65322eecd77ca558471fbdf049dfc0773a"
+  },
+  "metrics": {
+    "dice": 0.8488222226236153,
+    "iou": 0.7453084998592555,
+    "cldice": 0.8755755605240142
+  },
+  "scope": "supplementary comparator on already-exposed FIVES V2; no model/threshold tuning"
+}

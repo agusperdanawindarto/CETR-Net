@@ -1,0 +1,146 @@
+[
+  {
+    "method": "unet",
+    "seed": 42,
+    "stage": "baseline",
+    "path": "scripts/supplementary_20261202/unet/seed_42/train_baseline.py",
+    "sha256": "03a3e2789c2e941268ea11ea70179dfadd3a711cb7343aaadd187df2ec773220",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "unet",
+    "seed": 42,
+    "stage": "test",
+    "path": "scripts/supplementary_20261202/unet/seed_42/test_baseline.py",
+    "sha256": "330aaf58311e542992a213d4bb29be02a56e2b6abb51743bfd69ed6ae066cf92",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "unet",
+    "seed": 123,
+    "stage": "baseline",
+    "path": "scripts/supplementary_20261202/unet/seed_123/train_baseline.py",
+    "sha256": "2dfc52c0b5b0c45ab5b38852057887cc66b93d9c3f1826e1a2f7501452483de9",
+    "source_manifest_verified": false
+  },
+  {
+    "method": "unet",
+    "seed": 123,
+    "stage": "test",
+    "path": "scripts/supplementary_20261202/unet/seed_123/test_baseline.py",
+    "sha256": "dda406ced63d8cf569caa761a2e8dcb26b14f536a55a2ed5572a8193ddc5179b",
+    "source_manifest_verified": false
+  },
+  {
+    "method": "unet",
+    "seed": 2025,
+    "stage": "baseline",
+    "path": "scripts/supplementary_20261202/unet/seed_2025/train_baseline.py",
+    "sha256": "3134eb0368dda5400007bd59f54afee3c00d02f42c65e2a4eebb5e87e59205be",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "unet",
+    "seed": 2025,
+    "stage": "test",
+    "path": "scripts/supplementary_20261202/unet/seed_2025/test_baseline.py",
+    "sha256": "14232c77cece39f74b879c5ea3ea6862cc50f4f8af3de07cf4fd67053a38680f",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "attention-unet",
+    "seed": 42,
+    "stage": "baseline",
+    "path": "scripts/supplementary_20261202/attention-unet/seed_42/train_baseline.py",
+    "sha256": "eacbbebf60071ba7d40b4ff05b2ee83b11db12af4102cf628442491158e57e02",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "attention-unet",
+    "seed": 42,
+    "stage": "test",
+    "path": "scripts/supplementary_20261202/attention-unet/seed_42/test_baseline.py",
+    "sha256": "ba99ebc31998b1fa89df4bec97dbbe7280a81cf497c8060e5c0945ae5f1934d7",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "attention-unet",
+    "seed": 123,
+    "stage": "baseline",
+    "path": "scripts/supplementary_20261202/attention-unet/seed_123/train_baseline.py",
+    "sha256": "3d52e7c85ade705e1dc837400b08815dda5ce01dbd2180265e99922baf9abbfb",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "attention-unet",
+    "seed": 123,
+    "stage": "test",
+    "path": "scripts/supplementary_20261202/attention-unet/seed_123/test_baseline.py",
+    "sha256": "cd0e27dd395928b17adab12e83cbe0fe7bd26202b65df763ee0bbd201ed9c1cf",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "attention-unet",
+    "seed": 2025,
+    "stage": "baseline",
+    "path": "scripts/supplementary_20261202/attention-unet/seed_2025/train_baseline.py",
+    "sha256": "0f163438e2c5ed814855e2a1f998a0c4654621cada5e9267420c8a338b624baa",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "attention-unet",
+    "seed": 2025,
+    "stage": "test",
+    "path": "scripts/supplementary_20261202/attention-unet/seed_2025/test_baseline.py",
+    "sha256": "dba8765f88e7d744fe8eb39643c1ab9320f3557237a23fb50e2488116d2964a5",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "maskvsc",
+    "seed": 42,
+    "stage": "baseline",
+    "path": "scripts/supplementary_20261202/maskvsc/seed_42/train_baseline.py",
+    "sha256": "d4949931a79e6c73f565dd97fa011ba4102867ba360fe373a2f803ebdc3c3174",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "maskvsc",
+    "seed": 42,
+    "stage": "test",
+    "path": "scripts/supplementary_20261202/maskvsc/seed_42/test_baseline.py",
+    "sha256": "e107b37a39a52ed3270b408c0c5daa0924af5302b62a07f5edc50217de6a197d",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "maskvsc",
+    "seed": 123,
+    "stage": "baseline",
+    "path": "scripts/supplementary_20261202/maskvsc/seed_123/train_baseline.py",
+    "sha256": "15940a756818956f8b7ee3648d83b829bffbd3bf0eec4355ff74330663e8f1f3",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "maskvsc",
+    "seed": 123,
+    "stage": "test",
+    "path": "scripts/supplementary_20261202/maskvsc/seed_123/test_baseline.py",
+    "sha256": "280d16284733817c44e5bb692bc0104d4e98cb6a2474f324e69846ea5889682d",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "maskvsc",
+    "seed": 2025,
+    "stage": "baseline",
+    "path": "scripts/supplementary_20261202/maskvsc/seed_2025/train_baseline.py",
+    "sha256": "cb741fe6dc0f23881dfd93c6455d67be2343f2d5cad375709b90d789dbec5fa3",
+    "source_manifest_verified": true
+  },
+  {
+    "method": "maskvsc",
+    "seed": 2025,
+    "stage": "test",
+    "path": "scripts/supplementary_20261202/maskvsc/seed_2025/test_baseline.py",
+    "sha256": "1ff791281cd683bdbd8bffbf8aa68595f94f8fefb897a23a5a16e48edaddf79a",
+    "source_manifest_verified": true
+  }
+]
