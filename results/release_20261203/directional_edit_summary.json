@@ -1,0 +1,17 @@
+{
+  "records": 600,
+  "counts": {
+    "added_reference_vessel": 11540,
+    "added_reference_background": 41412,
+    "removed_reference_vessel": 26826,
+    "removed_reference_background": 5751,
+    "changed_pixels": 85529
+  },
+  "added_total": 52952,
+  "removed_total": 32577,
+  "correct_addition_fraction": 0.21793322254116937,
+  "correct_deletion_fraction": 0.17653559259600332,
+  "harmful_fraction": 0.7978346525739808,
+  "net_increase_pixel_disagreements": 50947,
+  "scope": "post-hoc pooled counts over three seed-specific prediction sets, not independent patients, not pooled Dice"
+}

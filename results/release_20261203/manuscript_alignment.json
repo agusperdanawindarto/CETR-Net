@@ -1,0 +1,18 @@
+{
+  "title": "Evaluating Evidence-Constrained Topology Refinement for Retinal Vessel Segmentation: A Multi-Seed Empirical Study",
+  "target_journal": "SN Computer Science",
+  "status": "prepared manuscript; not published or accepted",
+  "source_manuscript_sha256": "db2098ca1960013ca8bf977b001654e8d4e26032d1703446f89fdfad0542b18d",
+  "original_metrics_commit": "182cc64a61ccb60c7bd6b8dabd5fac1cf77a5412",
+  "contributions": [
+    "C1 (RQ1): Controlled factorized evaluation of evidence-constrained topology refinement. Seven head variants and a shared seed-matched frozen backbone disentangle observed effects of natural versus counterfactual supervision, geometry and probability statistics, appearance evidence, and symmetric versus asymmetric correction weights. This design evaluates the added correction mechanism rather than treating increased model complexity as evidence of benefit.",
+    "C2 (RQ2): Direction-specific empirical characterization of correction reliability. The locked paired Dice comparison and visual-group bootstrap quantify the net benefit of refinement, while a retrospective audit of 600 archived prediction pairs distinguishes correct and erroneous additions from correct and erroneous deletions. This reveals why the measured overlap can deteriorate despite individual successful edits and provides a reproducible diagnostic criterion for future selective refiners. Nine later comparator evaluations contextualize the findings without changing the locked contrast."
+  ],
+  "research_questions": "Two research questions organize the completed evidence. RQ1: How do counterfactual supervision, appearance-conditioned routing and asymmetric correction weights affect segmentation agreement under controlled, seed-matched refinement configurations? RQ2: Does the prespecified refiner improve the frozen backbone consistently across seeds and visual groups, and what is the realized balance of beneficial versus harmful pixel edits? RQ1 consolidates the original supervision and routing contrasts. RQ2 retains the locked primary comparison; its pixel-edit component and later comparator evaluations are explicitly retrospective or exploratory. The corresponding contributions are:",
+  "figures": 11,
+  "tables": 8,
+  "equations": 11,
+  "references": 15,
+  "evaluations": 33,
+  "predictions": 6600
+}

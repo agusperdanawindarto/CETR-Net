@@ -1,0 +1,4 @@
+seed,records,groups,added_reference_vessel,added_reference_background,removed_reference_vessel,removed_reference_background,changed_pixels,beneficial_pixels,harmful_pixels,harmful_fraction,delta_dice_improved,delta_dice_worsened,delta_dice_unchanged,delta_cldice_improved,delta_cldice_worsened,delta_cldice_unchanged,overlap_down_centerline_up,both_down
+42,200,197,3311,13288,9238,2300,28137,5611,22526,0.8005828624231439,7,190,0,33,164,0,28,162
+123,200,197,3625,13407,8995,2125,28152,5750,22402,0.795751633986928,9,187,1,38,159,0,31,156
+2025,200,197,4604,14717,8593,1326,29240,5930,23310,0.7971956224350205,15,182,0,55,142,0,40,142

@@ -1,0 +1,2 @@
+# Reproduction (archived predictions only)
+Requires Python, NumPy, Pillow and Matplotlib. Obtain the licensed FIVES data separately and the hash-matching archived prediction ZIPs from the authors. No training or inference is performed. The release directory must contain the original per-record metrics, SHA-256 manifest and prediction_archives/ subfolder. Use the --help options of each script; pass the frozen test plan to the audit script. The portable path adaptation is separate from the original execution snapshots.

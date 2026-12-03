@@ -1,0 +1,46 @@
+{
+  "source_reference_sha256": "14b3e59423d501283f952ecdb4d4f1a3ba8e5fd36aeb14f05cfae7918dd5d598",
+  "prediction_manifest_sha256": "42d90d4942eca1a3cdecca07cfd56e3912b0fc618ef79a64187969c1adb4a4e6",
+  "cases": [
+    1,
+    80,
+    160
+  ],
+  "seeds": [
+    42,
+    123,
+    2025
+  ],
+  "methods": [
+    "independent_backbone",
+    "dual_full_asymmetric",
+    "unet",
+    "attention-unet",
+    "maskvsc"
+  ],
+  "masks_verified": 45,
+  "dice_iou_reconciled": 45,
+  "cldice": "archived per-record score, not recomputed",
+  "new_training": false,
+  "new_inference": false,
+  "figures": {
+    "Fig02_Research_Framework.pdf": "1dabd4a67ff8188080268c0b1efc54366d728c894ef85a4c71b9ab46555ae7b8",
+    "Fig02_Research_Framework.png": "f97bf9c6c09757ddc9563929cab0671f3c6e03f3ca4a60e05a8be2809f122b70",
+    "Fig02_Research_Framework.svg": "a7bf3627673e98a60c9316333254fad62fb3dc893d8524fc9324bebbcb7f9196",
+    "Fig04_Baseline_Proposed_Architecture.pdf": "cf86a0c7505b9fe5cfed8dcf9fda03375618df891690affdb31c62227d68a280",
+    "Fig04_Baseline_Proposed_Architecture.png": "51a18c1537ca0857bd5a27dab310b1b7f5e85bcc2c09c7a04e87b0d0b64e7486",
+    "Fig04_Baseline_Proposed_Architecture.svg": "ecc22b6ee9e167773232d48d546bcf479f8595cc85dc77596165cca247412a82",
+    "Fig05_Training_Test_Evaluation_Integrity.pdf": "2cd451421f5e193160b208f3c13474ed615cfb6bfb797b4fc6fa39e3fff09b36",
+    "Fig05_Training_Test_Evaluation_Integrity.png": "f500827748e7a6f4cfb9930170095bf375b9072c871212bab24061af318adfbb",
+    "Fig05_Training_Test_Evaluation_Integrity.svg": "6bbf62c03ee048bcfff830a6be354c347fcf2764eb77bfa036c2f195fac2a88a",
+    "Fig11_Qualitative_Comparison_seed42.pdf": "51c67a0a294c26c417581ff596c6808832d30a20662b5bd00b8a5599256f7f2c",
+    "Fig11_Qualitative_Comparison_seed42.png": "1ff2d3dfe1004bc9ff4a72641a7e0259c9c67092d62d0bc8aa3e58fa93edf5bc",
+    "Fig11_Qualitative_Comparison_seed42.svg": "784da827a626147bf5516305a990bdd09934933852a368fb2bac91032a819efc",
+    "Qualitative_Comparison_seed123.pdf": "0e30657855c356cf155a5b07f94e94641022f4abfb3916977bcd60f4bd43f271",
+    "Qualitative_Comparison_seed123.png": "94f7e7e9e1b892f95ab2804a1935dd0e474166e3825a5ea05ebd829d4aa25de5",
+    "Qualitative_Comparison_seed123.svg": "076c684c9e03a021492c88f6b973267d2c5a250df6c316f7764cf6d552881ace",
+    "Qualitative_Comparison_seed2025.pdf": "29f175fe36b95fb48653193b0030e733f8151a9e32446502f195197427d1a25a",
+    "Qualitative_Comparison_seed2025.png": "11ceccd811e29ff2f72e5fdef73739e4cb24df6c3934d1650da67a11b334b9bf",
+    "Qualitative_Comparison_seed2025.svg": "0869432347015d090edfdc04fed62f3de2c0f1a96c1ec2bb79912a574d501468"
+  }
+}
